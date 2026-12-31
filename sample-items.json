@@ -1,0 +1,2 @@
+[{"kind": "ci", "title": "CI run #42", "conclusion": "failure"}, {"kind": "pr", "title": "Fix typo"}, {"kind": "pr", "title": "Bump deps"}, {"kind": "issue", "title": "Dark mode idea", "labels": []}]
+
